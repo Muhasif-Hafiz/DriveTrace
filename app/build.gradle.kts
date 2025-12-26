@@ -18,7 +18,7 @@ if (localProperties.exists()) {
 val mapsApiKey: String = localProps.getProperty("MAPS_API_KEY", "")
 
 android {
-    namespace = "com.example.pathtrackerapp"
+    namespace = "com.drivetrace.app"
     compileSdk = 36
 
     defaultConfig {
